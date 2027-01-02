@@ -1,37 +1,24 @@
 {
-  "id": "2027-01-01-amrap-10",
-  "date": "2027-01-01",
-  "title": "10 Min AMRAP",
-  "mode": "AMRAP",
-  "global_duration_sec": 600,
+  "id": "2027-01-02-race-sim",
+  "date": "2027-01-02",
+  "title": "35 Min Race Sim",
+  "mode": "FOR_TIME",
+  "global_duration_sec": 2100,
   "movements": [
-    {
-      "name": "Run",
-      "type": "timed",
-      "duration_sec": 120,
-      "reps": 0,
-      "auto_start": true
-    },
-    {
-      "name": "Wall Balls",
-      "type": "reps",
-      "duration_sec": 0,
-      "reps": 15,
-      "auto_start": false
-    },
-    {
-      "name": "Farmer Carry",
-      "type": "timed",
-      "duration_sec": 40,
-      "reps": 0,
-      "auto_start": true
-    },
-    {
-      "name": "Burpees",
-      "type": "reps",
-      "duration_sec": 0,
-      "reps": 8,
-      "auto_start": false
-    }
+    {"name": "Run", "type": "timed", "duration_sec": 240, "reps": 0, "auto_start": true},
+    {"name": "Ski Erg", "type": "timed", "duration_sec": 120, "reps": 0, "auto_start": true},
+    {"name": "DB Thrusters", "type": "reps", "duration_sec": 0, "reps": 12, "auto_start": false},
+    {"name": "Rest", "type": "timed", "duration_sec": 60, "reps": 0, "auto_start": true},
+    {"name": "Run", "type": "timed", "duration_sec": 240, "reps": 0, "auto_start": true},
+    {"name": "Ski Erg", "type": "timed", "duration_sec": 120, "reps": 0, "auto_start": true},
+    {"name": "Reverse Lunges", "type": "reps", "duration_sec": 0, "reps": 16, "auto_start": false},
+    {"name": "Rest", "type": "timed", "duration_sec": 60, "reps": 0, "auto_start": true},
+    {"name": "Run", "type": "timed", "duration_sec": 240, "reps": 0, "auto_start": true},
+    {"name": "Ski Erg", "type": "timed", "duration_sec": 120, "reps": 0, "auto_start": true},
+    {"name": "Farmer Carry", "type": "timed", "duration_sec": 60, "reps": 0, "auto_start": true},
+    {"name": "Rest", "type": "timed", "duration_sec": 60, "reps": 0, "auto_start": true},
+    {"name": "Run", "type": "timed", "duration_sec": 240, "reps": 0, "auto_start": true},
+    {"name": "Ski Erg", "type": "timed", "duration_sec": 120, "reps": 0, "auto_start": true},
+    {"name": "Wall Balls", "type": "reps", "duration_sec": 0, "reps": 15, "auto_start": false}
   ]
 }
