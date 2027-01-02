@@ -5,7 +5,7 @@
   "mode": "FOR_TIME",
   "global_duration_sec": 2100,
   "movements": [
-    {"name": "Run", "type": "timed", "duration_sec": 240, "reps": 0, "auto_start": true},
+    {"name": "Run", "type": "timed", "duration_sec": 20, "reps": 0, "auto_start": true},
     {"name": "Ski Erg", "type": "timed", "duration_sec": 120, "reps": 0, "auto_start": true},
     {"name": "DB Thrusters", "type": "reps", "duration_sec": 0, "reps": 12, "auto_start": false},
     {"name": "Rest", "type": "timed", "duration_sec": 60, "reps": 0, "auto_start": true},
